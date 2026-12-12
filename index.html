@@ -117,77 +117,12 @@ textarea{width:100%;min-height:120px;font:13px/1.4 ui-monospace,monospace;paddin
 dialog{border:0;border-radius:12px;max-width:520px;width:calc(100% - 32px);background:var(--bg);color:var(--ink);box-shadow:0 10px 40px rgba(0,0,0,.4)}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
 @media print{aside,.vbar,header button{display:none}main{display:block}}
-/* ---- tech wizard (public app) ---- */
-#wiz{max-width:720px;margin:0 auto;padding:0 16px calc(110px + env(safe-area-inset-bottom))}
-#wprog{position:sticky;top:0;z-index:30;list-style:none;margin:0 -16px;padding:10px 12px;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--bg);border-bottom:1px solid var(--line)}
-#wprog button{width:100%;min-height:48px;padding:4px 2px;border-radius:10px;border:2px solid var(--line);background:var(--soft);color:var(--ink);font:700 15px/1.1 Barlow,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
-#wprog button b{font:italic 800 18px/1 "Barlow Condensed",sans-serif}
-#wprog button.done{border-color:var(--em)}
-#wprog button[aria-current=step]{background:var(--em);border-color:var(--em);color:#000}
-.wstep h2{margin:18px 0 4px;font-size:32px}
-.wstep>.lead{margin:0 0 12px;font-size:18px;opacity:.85}
-#wiz input,#wiz select,#wiz textarea{min-height:56px;font-size:20px;border-radius:10px}
-#wiz textarea{font:18px/1.4 Barlow,sans-serif;min-height:96px}
-#wiz label{font-size:16px;margin:14px 0 6px}
-#wiz fieldset{padding:4px 14px 16px}
-#wiz legend{font-size:18px}
-#wbar{position:fixed;z-index:40;left:0;right:0;bottom:0;display:flex;gap:10px;padding:10px calc(12px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(12px + env(safe-area-inset-left));background:var(--bg);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(0,0,0,.12)}
-#wbar button{min-height:62px;font-size:21px;font-weight:800;border-radius:12px}
-#wBack{flex:0 0 32%}#wNext{flex:1}
-.usearch{position:relative}
-#uSearch{padding-left:44px}
-.usearch svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);opacity:.6}
-.ugrp{font:italic 800 18px "Barlow Condensed",sans-serif;text-transform:uppercase;margin:16px 0 6px;opacity:.75}
-.ucard{display:block;width:100%;text-align:left;min-height:68px;margin:0 0 8px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;background:var(--soft);color:var(--ink);font:700 19px/1.25 Barlow,sans-serif}
-.ucard small{display:block;font-weight:500;font-size:14px;opacity:.75;margin-top:2px}
-.ucard[aria-pressed=true]{border-color:var(--em);background:light-dark(#fff3ec,#2a1a10);box-shadow:inset 6px 0 0 var(--em)}
-.ucard.nl{border-style:dashed}
-#custom{margin:4px 0 8px;padding:4px 14px 16px;border:2px solid var(--em);border-radius:12px}
-.kin{cursor:pointer;caret-color:transparent}
-.kin.act{outline:3px solid var(--em);outline-offset:1px}
-.diag{display:block;width:100%;max-width:520px;margin:6px auto 4px;color:var(--ink)}
-.ok{color:light-dark(#1b7f3b,#5fd38a);font-weight:700;margin:8px 0}
-#s3warn #bwarn:empty::before,#w2:empty::before{content:"✓ No problems found";color:light-dark(#1b7f3b,#5fd38a);font-weight:700;display:block;margin:8px 0}
-#bwarn .warn,#w2 .warn{font-size:17px}
-#s3view #view{height:calc(100dvh - 330px);min-height:320px;border-radius:12px}
-#s3view section.view{margin:0 -16px}
-@media(min-width:721px){#s3view section.view{margin:0}}
-#s3more details.more{margin-top:8px;border:1px solid var(--line);border-radius:12px;padding:0 14px}
-#s3more details.more>summary{min-height:56px;font-size:18px}
-.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.seg button{min-height:56px;font-size:18px;border-radius:10px}
-.seg button[aria-pressed=true]{background:var(--em);border-color:var(--em);color:#000}
-.req::after{content:" *";color:var(--warn)}
-.bad{outline:3px solid var(--warn)!important}
-#qMsg{font-size:18px;opacity:1;font-weight:600}
-#outbox{margin:12px 0 0;padding:12px 14px;border-radius:12px;background:light-dark(#fff3ec,#2a1a10);border:2px solid var(--em);font-weight:600;font-size:17px}
-#outbox button{margin-top:8px;width:100%;min-height:52px}
-#qImg{display:block;width:100%;margin:12px 0;border-radius:12px;border:1px solid var(--line)}
-/* fraction keypad */
-#pad{position:fixed;z-index:60;left:0;right:0;bottom:0;background:#111;color:#fff;padding:10px calc(10px + env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom)) calc(10px + env(safe-area-inset-left));border-top:4px solid var(--em);box-shadow:0 -8px 30px rgba(0,0,0,.4)}
-#pad .padTop{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 4px 8px}
-#padLbl{font-weight:700;font-size:16px;color:#ffb48a}
-#padVal{font:800 34px/1 Barlow,sans-serif;min-height:34px}
-#pad .g{display:grid;gap:6px;margin-bottom:6px}
-#pad .f8{grid-template-columns:repeat(7,1fr)}#pad .f16{grid-template-columns:repeat(8,1fr)}
-#pad .k{grid-template-columns:repeat(3,1fr)}#pad .a{grid-template-columns:1fr 1fr 1fr}
-#pad button{min-height:52px;border-radius:10px;border:0;background:#2a2e33;color:#fff;font:700 22px Barlow,sans-serif;padding:0}
-#pad .f8 button{background:#3a2a20;color:#ffd2b8;font-size:17px}
-#pad .f16 button{background:#2a221d;color:#e8c2ad;font-size:13px;min-height:40px}
-#pad .a button{font-size:18px}
-#pad .a .pri{background:var(--em);color:#000}
-body.padOpen #wiz{padding-bottom:420px}
-@media(max-width:360px){#pad .f8 button{font-size:15px}#pad .f16 button{font-size:11px}}
-#s3view .vbar button{min-height:50px;font-size:16px;padding:6px 12px}
-#s3view .tapHint{font-size:14px}
-.kin{scroll-margin-top:150px}
-@media (pointer:coarse){#s3view #zin,#s3view #zout{display:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header><h1><img src="data:image/png;base64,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" alt="TDS Fabrication"><span>Curb Riser</span></h1>
-<nav><a href="#build" id="tBuild" aria-current="page">Build</a><a href="#cut-list" id="tCut">Cut list</a><a href="#steps" id="tSteps">Steps</a><a href="#how-to" id="tHow">How to</a></nav></header>
+<nav><a href="#build" id="tBuild" aria-current="page">Build</a><a href="#cut-list" id="tCut">Cut list</a><a href="#how-to" id="tHow">How to</a></nav></header>
 <main id="pBuild">
 <aside>
   <label for="unit">Unit going on</label>
@@ -198,7 +133,7 @@ body.padOpen #wiz{padding-bottom:420px}
   <div><label for="curbW">Curb N-S</label><input id="curbW" inputmode="decimal"></div></div>
   <label for="H">Height</label><input id="H" inputmode="decimal">
   <div id="bwarn"></div>
-  <a class="go" href="#cut-list">Cut list and plasma files →</a><a class="go" href="#steps" style="background:var(--soft);color:var(--ink);border:2px solid var(--em)">Walk through it step by step →</a>
+  <a class="go" href="#cut-list">Cut list and plasma files →</a>
 
   <details class="more"><summary>More settings</summary>
   <fieldset><legend>Unit opening</legend>
@@ -262,90 +197,6 @@ body.padOpen #wiz{padding-bottom:420px}
     <div class="btns"><button id="copy" class="pri">Copy cut list</button><a class="go" href="#build">← Back to build</a></div>
     <p class="hint">Check the first one against the shop print before cutting. Do a test bend on scrap.</p>
 </section>
-
-<div id="wiz" hidden>
-<ol id="wprog" aria-label="Steps">
-  <li><button type="button" data-s="0"><b>1</b>Unit</button></li>
-  <li><button type="button" data-s="1"><b>2</b>Curb</button></li>
-  <li><button type="button" data-s="2"><b>3</b>Check</button></li>
-  <li><button type="button" data-s="3"><b>4</b>Cut</button></li>
-</ol>
-<div id="outbox" hidden></div>
-
-<section class="wstep" id="s1">
-  <h2>Pick the unit</h2>
-  <p class="lead">What unit is going on the roof?</p>
-  <div class="usearch"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5 21 21"/></svg>
-  <input id="uSearch" type="search" placeholder="Search: Trane, 10 ton, Precedent…" aria-label="Search units" autocomplete="off"></div>
-  <div id="ucards"></div>
-  <div id="custom" hidden>
-    <p class="hint" style="font-size:15px;margin-top:10px">Type the opening on the bottom of the unit: the size the riser's top has to match.</p>
-    <div class="row"><div><label for="kUL">Opening length</label><input id="kUL" class="kin" data-mirror="uLen" readonly inputmode="none"></div>
-    <div><label for="kUW">Opening width</label><input id="kUW" class="kin" data-mirror="uWid" readonly inputmode="none"></div></div>
-  </div>
-  <div id="s1info"></div>
-</section>
-
-<section class="wstep" id="s2" hidden>
-  <h2>Measure the curb</h2>
-  <p class="lead">Measure the existing curb on the roof, outside to outside.</p>
-  <svg class="diag" viewBox="0 0 520 210" role="img" aria-label="Where to measure: curb E-W across, curb N-S front to back, riser height">
-    <g fill="none" stroke="currentColor" stroke-width="3">
-      <rect x="40" y="40" width="230" height="130" rx="4"/>
-      <rect x="54" y="54" width="202" height="102" rx="2" stroke-dasharray="6 5" opacity=".45"/>
-    </g>
-    <g stroke="#ff6b1a" stroke-width="3" fill="#ff6b1a">
-      <line x1="40" y1="22" x2="270" y2="22"/><path d="M40 22l12-7v14zM270 22l-12-7v14z"/>
-      <line x1="290" y1="40" x2="290" y2="170"/><path d="M290 40l-7 12h14zM290 170l-7-12h14z"/>
-    </g>
-    <g font-family="Barlow,sans-serif" font-weight="700" font-size="17" fill="currentColor">
-      <text x="155" y="15" text-anchor="middle">Curb E-W</text>
-      <text x="300" y="110">N-S</text>
-      <text x="155" y="112" text-anchor="middle" font-size="14" opacity=".6">TOP VIEW</text>
-      <text x="20" y="200" font-size="14">N ↑</text>
-    </g>
-    <g fill="none" stroke="currentColor" stroke-width="3">
-      <path d="M360 190h140"/><rect x="380" y="150" width="100" height="40" opacity=".5"/>
-      <path d="M372 150v-14h116v14M384 136l14-62h64l14 62M398 74v-12h64v12"/>
-    </g>
-    <g stroke="#ff6b1a" stroke-width="3" fill="#ff6b1a">
-      <line x1="506" y1="62" x2="506" y2="150"/><path d="M506 62l-7 12h14zM506 150l-7-12h14z"/>
-    </g>
-    <g font-family="Barlow,sans-serif" font-weight="700" font-size="15" fill="currentColor">
-      <text x="430" y="50" text-anchor="middle">Riser height</text>
-      <text x="430" y="176" text-anchor="middle" font-size="13" opacity=".7">old curb</text>
-    </g>
-  </svg>
-  <div class="row"><div><label for="kL">Curb E-W</label><input id="kL" class="kin" data-mirror="curbL" readonly inputmode="none"></div>
-  <div><label for="kW">Curb N-S</label><input id="kW" class="kin" data-mirror="curbW" readonly inputmode="none"></div></div>
-  <label for="kH">Riser height</label><input id="kH" class="kin" data-mirror="H" readonly inputmode="none">
-  <div id="w2"></div>
-</section>
-
-<section class="wstep" id="s3" hidden>
-  <h2>Check the model</h2>
-  <p class="lead">Turn or flip to match the roof. Tap any part to change it.</p>
-  <div id="s3view"></div>
-  <div id="s3warn"></div>
-  <div id="s3more"></div>
-</section>
-
-<section class="wstep" id="s4" hidden>
-  <h2>Cut it</h2>
-  <p class="lead">Cut list, bend lines and plasma files for this build.</p>
-  <div id="s4cut"></div>
-</section>
-</div>
-
-<nav id="wbar" aria-label="Step navigation" hidden><button type="button" id="wBack">Back</button><button type="button" id="wNext" class="pri">Next</button></nav>
-
-<div id="pad" hidden role="dialog" aria-label="Number pad">
-  <div class="padTop"><span id="padLbl"></span><output id="padVal"></output></div>
-  <div class="g f8"><button type="button" data-f="1/8">1/8</button><button type="button" data-f="1/4">1/4</button><button type="button" data-f="3/8">3/8</button><button type="button" data-f="1/2">1/2</button><button type="button" data-f="5/8">5/8</button><button type="button" data-f="3/4">3/4</button><button type="button" data-f="7/8">7/8</button></div>
-  <div class="g f16"><button type="button" data-f="1/16">1/16</button><button type="button" data-f="3/16">3/16</button><button type="button" data-f="5/16">5/16</button><button type="button" data-f="7/16">7/16</button><button type="button" data-f="9/16">9/16</button><button type="button" data-f="11/16">11/16</button><button type="button" data-f="13/16">13/16</button><button type="button" data-f="15/16">15/16</button></div>
-  <div class="g k"><button type="button" data-d="7">7</button><button type="button" data-d="8">8</button><button type="button" data-d="9">9</button><button type="button" data-d="4">4</button><button type="button" data-d="5">5</button><button type="button" data-d="6">6</button><button type="button" data-d="1">1</button><button type="button" data-d="2">2</button><button type="button" data-d="3">3</button><button type="button" data-d="clr">Clear</button><button type="button" data-d="0">0</button><button type="button" data-d="bk" aria-label="Delete">⌫</button></div>
-  <div class="g a"><button type="button" id="padPrev">◀ Prev</button><button type="button" id="padNext">Next ▶</button><button type="button" id="padDone" class="pri">Done</button></div>
-</div>
 
 <section id="pHow" class="how" hidden>
   <div class="hero"><h2>Spec a curb riser in under a minute</h2>
@@ -1840,149 +1691,6 @@ async function saveDxf(i){
   catch(e){$('dxfMsg').textContent='Could not save or copy the file on this device.'}
 }
 
-// ---------- tech wizard: Unit > Curb > Check > Send ----------
-const QUOTE_TO='admin@tdsfab.com',CK='curbRiser.contact',JK='curbRiser.job',OB='curbRiser.outbox',SK='curbRiser.step';
-const SHOP=true,STEPS=['Unit','Curb','Check',SHOP?'Cut':'Send'];let step=0,padInp=null,padFresh=false;
-const lsGet=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(_){return d}};
-const lsSet=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
-const CONTACT=['qCo','qName','qPh','qEm'],JOB=['qJobNo','qAddr','qDate','qQty','qNote'];
-function unitLabel(){return $('unit').selectedOptions[0]?.textContent||''}
-function delivery(){return $('qDel').querySelector('[aria-pressed=true]')?.dataset.v||''}
-function quoteBody(){
-  const q=k=>$(k).value.trim();
-  return lastText+`\n\nJOB\nJob number / PO: ${q('qJobNo')||'-'}\nSite address: ${q('qAddr')}\nNeeded by: ${q('qDate')||'-'}\nQuantity: ${q('qQty')||'1'}\nDelivery: ${delivery()}\nNotes: ${q('qNote')||'-'}\n\nFROM\n${q('qName')}, ${q('qCo')}\nPhone: ${q('qPh')}\nEmail: ${q('qEm')||'-'}\n\nSent from the TDS Curb Riser app.`;
-}
-function quoteSubj(){const j=$('qJobNo').value.trim();return `Curb riser quote request: ${$('qCo').value.trim()}${j?' - job '+j:''}`}
-function saveForm(){lsSet(CK,Object.fromEntries(CONTACT.map(k=>[k,$(k).value])));lsSet(JK,{...Object.fromEntries(JOB.map(k=>[k,$(k).value])),del:delivery()})}
-function quotePic(){const b=snapshot();if(b)$('qImg').src='data:image/png;base64,'+b;return b}
-function mailto(subj,body){location.href=`mailto:${QUOTE_TO}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`}
-function checkForm(){
-  document.querySelectorAll('#qF .bad').forEach(e=>e.classList.remove('bad'));
-  const need=[['qAddr','the job site address'],['qCo','your company'],['qName','your name'],['qPh','a phone number']].filter(([k])=>!$(k).value.trim());
-  if(!need.length)return true;
-  need.forEach(([k])=>$(k).classList.add('bad'));$(need[0][0]).focus();$(need[0][0]).scrollIntoView({block:'center'});
-  $('qMsg').textContent='Add '+need.map(x=>x[1]).join(', ')+'.';return false;
-}
-function sendQuote(){
-  if(!checkForm())return;saveForm();const subj=quoteSubj(),body=quoteBody();
-  if(!navigator.onLine){const ob=lsGet(OB,[]);ob.push({subj,body,t:Date.now()});lsSet(OB,ob);showOutbox();
-    $('qMsg').textContent='No signal right now. The request is saved on this phone. Send it from the banner at the top when you have signal.';return}
-  mailto(subj,body);$('qMsg').textContent='Your mail app should open with the request filled in. Tap Send there.';$('qNew').hidden=false;
-}
-async function shareQuote(){
-  if(!checkForm())return;saveForm();const b=quotePic(),text=quoteBody();
-  try{
-    if(b&&navigator.canShare){const bin=atob(b),u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);
-      const f=new File([u],'curb-riser.png',{type:'image/png'});
-      if(navigator.canShare({files:[f]})){await navigator.share({files:[f],title:quoteSubj(),text});return}}
-    if(navigator.share){await navigator.share({title:quoteSubj(),text});return}
-    await navigator.clipboard.writeText(text);$('qMsg').textContent='Sharing is not available here, so the details were copied.';
-  }catch(err){if(err&&err.name!=='AbortError')$('qMsg').textContent='Could not open sharing. Use Send to TDS instead.'}
-}
-function showOutbox(){
-  const ob=lsGet(OB,[]),el=$('outbox');el.hidden=!ob.length;if(!ob.length)return;
-  const n=ob.length,s=n>1?'s':'';
-  el.innerHTML=navigator.onLine?`${n} quote request${s} saved while you had no signal.<button class="pri" id="obSend">Send ${n>1?'the next one':'it'} now</button>`:`${n} quote request${s} saved. ${n>1?'They':'It'} will be ready to send when you have signal.`;
-  const b=$('obSend');if(b)b.onclick=()=>{const q=lsGet(OB,[]),x=q.shift();lsSet(OB,q);showOutbox();if(x)mailto(x.subj,x.body)};
-}
-// ---- unit cards
-function renderCards(){
-  const words=$('uSearch').value.toLowerCase().split(/\s+/).filter(Boolean),cur=$('unit').value;
-  const hit=u=>{const t=[u.name,u.models,u.grp,u.curb,u.note].join(' ').toLowerCase().replace(/–/g,'-');return words.every(w=>t.includes(w.replace(/–/g,'-'))||(/^\d+(\.\d+)?$/.test(w)&&t.match(new RegExp('\\b'+w+'\\b'))))};
-  const groups=[];for(const u of allUnits().filter(hit)){const g=u.grp||'Saved on this phone';let G=groups.find(x=>x[0]===g);if(!G)groups.push(G=[g,[]]);G[1].push(u)}
-  const card=(id,name,sub,cls='')=>`<button type="button" class="ucard ${cls}" data-id="${esc(id)}" aria-pressed="${cur===id}">${esc(name)}${sub?`<small>${esc(sub)}</small>`:''}</button>`;
-  $('ucards').innerHTML=groups.map(([g,us])=>`<div class="ugrp">${esc(g)}</div>`+us.map(u=>card(u.id,u.name,u.tcL?`Trane curb ${u.curb.split(' ')[0]} · ${u.models}`:(u.note||''))).join('')).join('')
-    +(groups.length?'':'<p class="hint" style="font-size:16px">No match. Try fewer words, or pick Not listed.</p>')
-    +card('__manual','Not listed: type the unit opening','Use this for any other make or model','nl');
-  $('custom').hidden=cur!=='__manual';
-}
-function pickUnit(id){$('unit').value=id;$('unit').dispatchEvent(new Event('change'));renderCards();syncK();
-  if(id==='__manual'){$('custom').scrollIntoView({block:'center',behavior:'smooth'})}}
-// ---- keypad inputs
-function syncK(){document.querySelectorAll('[data-mirror]').forEach(i=>i.value=$(i.dataset.mirror).value)}
-function setK(inp,v){inp.value=v;$('padVal').textContent=v||' ';inp.dispatchEvent(new Event('input',{bubbles:true}))}
-function kList(){return [...document.querySelectorAll('.kin')].filter(i=>i.offsetParent)}
-function openPad(inp){
-  if(padInp)padInp.classList.remove('act');padInp=inp;inp.classList.add('act');
-  const l=document.querySelector(`label[for="${inp.id}"]`);$('padLbl').textContent=l?l.textContent:'';
-  padFresh=true;$('padVal').textContent=inp.value||' ';$('pad').hidden=false;document.body.classList.add('padOpen');
-  const L=kList(),i=L.indexOf(inp);$('padPrev').disabled=i<=0;$('padNext').textContent=i<L.length-1?'Next ▶':'Close';
-  setTimeout(()=>inp.scrollIntoView({block:'start',behavior:'smooth'}),30);
-}
-function closePad(){if(padInp)padInp.classList.remove('act');padInp=null;$('pad').hidden=true;document.body.classList.remove('padOpen')}
-function padKey(k){
-  if(!padInp)return;let v=padInp.value.trim();if(padFresh&&k!=='bk'&&k!=='clr'&&!(k.includes('/')&&/^\d+$/.test(v)))v='';padFresh=false;const hasF=v.includes('/');
-  if(k==='bk'){v=hasF?v.replace(/\s*\d+\/\d+$/,''):v.slice(0,-1)}
-  else if(k==='clr')v='';
-  else if(k==='.'){if(!hasF&&!v.includes('.'))v+=(v?'':'0')+'.'}
-  else if(/^\d$/.test(k)){if(hasF)v=v.replace(/\s*\d+\/\d+$/,'');v+=k}
-  else if(k.includes('/')){v=v.replace(/\s*\d+\/\d+$/,'').replace(/\.\d*$/,'');v=(v&&v!=='0'?v+' ':'')+k}
-  setK(padInp,v);
-}
-function makeKin(inp){inp.classList.add('kin');inp.readOnly=true;inp.setAttribute('inputmode','none');inp.addEventListener('click',()=>openPad(inp))}
-// ---- steps
-function stepOk(i){
-  if(i===0&&!$('unit').value){return 'Pick a unit first.'}
-  if(i===0&&$('unit').value==='__manual'&&!(parse($('uLen').value)>0&&parse($('uWid').value)>0))return 'Type the unit opening length and width.';
-  if(i===1&&!(parse($('curbL').value)>0&&parse($('curbW').value)>0&&parse($('H').value)>0))return 'Fill in all three boxes.';
-  return '';
-}
-function go(i,quiet){
-  i=Math.max(0,Math.min(3,i));
-  if(!quiet&&i>step){for(let s=step;s<i;s++){const m=stepOk(s);if(m){toast(m);i=s;break}}}
-  closePad();step=i;lsSet(SK,i);
-  ['s1','s2','s3','s4'].forEach((id,k)=>$(id).hidden=k!==i);
-  document.querySelectorAll('#wprog button').forEach((b,k)=>{b.classList.toggle('done',k<i);if(k===i)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});
-  $('wBack').hidden=i===0;$('wNext').hidden=SHOP&&i===3;$('wNext').textContent=i<3?'Next: '+STEPS[i+1]+' ▶':'Send to TDS';
-  if(i===1||i===0)syncK();
-  if(i===3&&!SHOP){setTimeout(quotePic,60);$('qMsg').textContent=''}
-  if(!quiet)scrollTo(0,0);
-}
-let toastT=null;function toast(m){let t=$('wtoast');if(!t){t=document.createElement('div');t.id='wtoast';t.setAttribute('role','alert');t.style.cssText='position:fixed;z-index:70;left:16px;right:16px;bottom:calc(96px + env(safe-area-inset-bottom));background:#b3261e;color:#fff;font-weight:700;font-size:18px;padding:14px;border-radius:12px;text-align:center';document.body.appendChild(t)}
-  t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,3500)}
-// the builder pieces (3D view with tap-to-edit, Turn, Flip, zoom, labels; settings) move into the steps and back
-const MOVES=[[()=>document.querySelector('section.view'),'s3view'],[()=>$('bwarn'),'s3warn'],[()=>document.querySelector('details.more'),'s3more'],[()=>document.querySelector('details.info'),'s1info']];
-let moved=false,marks=[];
-function wizEnter(){if(moved)return;moved=true;
-  marks=MOVES.map(([f,id])=>{const n=f();if(!n)return null;const m=document.createComment('w');n.parentNode.insertBefore(m,n);$(id).appendChild(n);return [n,m]});
-  if(SHOP){const c=$('pCut');while(c.firstChild)$('s4cut').appendChild(c.firstChild)}
-  renderCards();syncK();go(step,true)}
-function wizLeave(){if(!moved)return;moved=false;closePad();
-  marks.forEach(x=>{if(x){x[1].parentNode.insertBefore(x[0],x[1]);x[1].remove()}});marks=[];
-  if(SHOP){const s=$('s4cut');while(s.firstChild)$('pCut').appendChild(s.firstChild)}}
-function wizInit(){
-  new MutationObserver(()=>{$('w2').innerHTML=$('bwarn').innerHTML}).observe($('bwarn'),{childList:true,subtree:true});
-  // units
-  renderCards();$('uSearch').addEventListener('input',renderCards);
-  $('ucards').addEventListener('click',e=>{const c=e.target.closest('.ucard');if(c)pickUnit(c.dataset.id)});
-  $('unit').addEventListener('change',()=>{renderCards();syncK()});
-  // keypad
-  document.querySelectorAll('[data-mirror]').forEach(i=>{i.addEventListener('click',()=>openPad(i));
-    i.addEventListener('input',()=>{const o=$(i.dataset.mirror);o.value=i.value;o.dispatchEvent(new Event('input',{bubbles:true}))})});
-  new MutationObserver(()=>$('shF').querySelectorAll('input:not(.kin)').forEach(makeKin)).observe($('shF'),{childList:true});
-  $('pad').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.d)padKey(b.dataset.d);else if(b.dataset.f)padKey(b.dataset.f)});
-  $('padDone').onclick=closePad;
-  $('padNext').onclick=()=>{const L=kList(),i=L.indexOf(padInp);if(i>=0&&i<L.length-1)openPad(L[i+1]);else closePad()};
-  $('padPrev').onclick=()=>{const L=kList(),i=L.indexOf(padInp);if(i>0)openPad(L[i-1])};
-  addEventListener('keydown',e=>{if(!padInp||e.metaKey||e.ctrlKey)return;const k=e.key;
-    if(/^\d$/.test(k)||k==='.')padKey(k);else if(k==='Backspace')padKey('bk');else if(k==='Enter'||k==='Tab'){e.preventDefault();$('padNext').click()}else if(k==='Escape')closePad();else if(k===' '||k==='/'){e.preventDefault()}else return;e.preventDefault()});
-  document.addEventListener('pointerdown',e=>{if(padInp&&!e.target.closest('#pad,.kin'))closePad()});
-  // nav
-  $('wBack').onclick=()=>go(step-1);
-  $('wNext').onclick=()=>step<3?go(step+1):(SHOP?0:sendQuote());
-  document.querySelectorAll('#wprog button').forEach(b=>b.onclick=()=>go(+b.dataset.s));
-  step=+lsGet(SK,0)||0;if(SHOP)return;
-  // send step
-  const c=lsGet(CK,{}),j=lsGet(JK,{});CONTACT.forEach(k=>{if(c[k])$(k).value=c[k]});JOB.forEach(k=>{if(j[k])$(k).value=j[k]});
-  if(j.del)$('qDel').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===j.del));
-  $('qDel').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('qDel').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));saveForm()});
-  $('qF').addEventListener('input',e=>{e.target.classList.remove('bad');saveForm()});
-  $('qF').addEventListener('submit',e=>{e.preventDefault();sendQuote()});
-  $('qShare').onclick=shareQuote;
-  $('qNew').hidden=true;$('qNew').onclick=()=>{JOB.forEach(k=>$(k).value=k==='qQty'?'1':'');saveForm();$('qNew').hidden=true;go(0,true);scrollTo(0,0)};
-  addEventListener('online',showOutbox);addEventListener('offline',showOutbox);showOutbox();
-}
-
 // ---------- wiring ----------
 function update(){
   const p=readP();
@@ -2025,10 +1733,8 @@ function init(){
   $('ioLoad').addEventListener('click',()=>{try{const a=JSON.parse($('ioTxt').value);if(!Array.isArray(a))throw 0;
     const ok=a.filter(u=>u&&typeof u.name==='string'&&FIELDS.every(k=>isFinite(+u[k]))).map(u=>{const o={id:'u'+Math.random().toString(36).slice(2),name:String(u.name),note:String(u.note||''),walls:!!u.walls};FIELDS.forEach(k=>o[k]=+u[k]);SELS.forEach(k=>{const ok=[...$(k).options].map(x=>x.value);o[k]=ok.includes(String(u[k]))?String(u[k]):ok[0]});return o});
     store.units.push(...ok);save();fillSelect($('unit').value);$('ioLoad').textContent=`Loaded ${ok.length}`}catch(e){$('ioLoad').textContent='Not a unit list'}});
-  wizInit();
-  const route=()=>{const h=location.hash,v=h==='#cut-list'?'Cut':h==='#how-to'?'How':h==='#steps'?'Steps':'Build';
-    for(const k of ['Build','Cut','How','Steps']){const pg=k==='Steps'?$('wiz'):$('p'+k);pg.hidden=k!==v;if(k===v)$('t'+k).setAttribute('aria-current','page');else $('t'+k).removeAttribute('aria-current')}
-    $('wbar').hidden=v!=='Steps';if(v==='Steps')wizEnter();else wizLeave();scrollTo(0,0)};
+  const route=()=>{const v=location.hash==='#cut-list'?'Cut':location.hash==='#how-to'?'How':'Build';
+    for(const k of ['Build','Cut','How']){$('p'+k).hidden=k!==v;if(k===v)$('t'+k).setAttribute('aria-current','page');else $('t'+k).removeAttribute('aria-current')}scrollTo(0,0)};
   addEventListener('hashchange',route);route();
   initThree();update();setView('iso');
 }
