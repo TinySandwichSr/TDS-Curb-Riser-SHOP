@@ -1329,7 +1329,26 @@ const PRESETS=[
   retO:'see drawing',supO:'see drawing',duct:'Opening dims on this drawing are not labeled clearly enough to trust. Measure on site.',src:SRC('ACC-SVN297A-EN (Jan 2025) fig. 1')},
  {id:'trane-fdn-1525',grp:'Trane Foundation',name:'Foundation 15–25 ton',models:'E/GCC180–300, E/GDK180–300',
   curb:'BAYCURB027 (14 1/16 tall)',tcL:116.875,tcW:80.625,base:'117 3/16 × 81',
-  retO:'22 1/4 × 77',supO:'28 9/16 × 69 1/2',duct:'Return starts 1 13/16 in from the return end, 23 1/4 in between return and supply, 1 in rails.',src:SRC('ACC-SVN73P-EN (Sep 2024) table 2')}
+  retO:'22 1/4 × 77',supO:'28 9/16 × 69 1/2',duct:'Return starts 1 13/16 in from the return end, 23 1/4 in between return and supply, 1 in rails.',src:SRC('ACC-SVN73P-EN (Sep 2024) table 2')},
+ // Other brands (Dec 13 2026): tcL x tcW = outside of the maker's own roof curb (straight walls, so top = base).
+ {id:'carrier-48fc-0407',grp:'Carrier',mfr:'Carrier',name:'Carrier 48FC 3–6 ton (04–07)',models:'48FC 04–07. Bryant and ICP versions not checked.',
+  curb:'CRRFCURB001A01 (14 in) / CRRFCURB002A01 (24 in)',tcL:70.875,tcW:40.6875,base:'70 7/8 × 40 11/16 (straight curb)',
+  retO:'see drawing',supO:'see drawing',duct:'Curb inside 67 3/8 × 37 3/16, 1 3/4 in rails. Opening dims on this drawing are not labeled clearly enough to trust. Measure on site.',src:'Carrier 48FC-4-7-05SI install instructions fig. 3'},
+ {id:'carrier-48fc-0814',grp:'Carrier',mfr:'Carrier',name:'Carrier 48FC 7.5–12.5 ton (08–14)',models:'48FC 08–14. Bryant and ICP versions not checked.',
+  curb:'CRRFCURB003A01 (14 in) / CRRFCURB004A01 (24 in)',tcL:81.75,tcW:53.5,base:'81 3/4 × 53 1/2 (straight curb)',
+  retO:'see drawing',supO:'see drawing',duct:'Curb inside 78 1/4 × 50, 1 3/4 in rails. Opening dims on this drawing are not labeled clearly enough to trust. Measure on site.',src:'Carrier 48FC-8-14-02SI install instructions fig. 4'},
+ {id:'lennox-lgm-a',grp:'Lennox Model L',mfr:'Lennox',name:'Lennox Model L 3–6 ton (A box)',models:'LGM036–074',
+  curb:'11F50 (8 in), 11F51 (14 in), 11F52 (18 in), 11F53 (24 in) hybrid curb',tcL:79.75,tcW:41.5,base:'79 3/4 × 41 1/2 (straight curb)',
+  retO:'see drawing',supO:'see drawing',duct:'Curb inside 76 1/4 × 38, 1 3/4 in rails. Check the openings on the Lennox drawing before you build.',src:'Lennox LGM A box product specs (Nov 2024) p. 20 and 40'},
+ {id:'lennox-lgm-b',grp:'Lennox Model L',mfr:'Lennox',name:'Lennox Model L 7.5–12.5 ton (B box)',models:'LGM092–150',
+  curb:'11F54 (8 in), 11F55 (14 in), 11F56 (18 in), 11F57 (24 in) hybrid curb',tcL:95.375,tcW:54.25,base:'95 3/8 × 54 1/4 (straight curb)',
+  retO:'see drawing',supO:'see drawing',duct:'Curb inside 91 7/8 × 50 3/4, 1 3/4 in rails. Check the openings on the Lennox drawing before you build.',src:'Lennox LGM B box product specs, bulletin 210936 (Nov 2024) p. 20 and 37'},
+ {id:'lennox-lgm-c',grp:'Lennox Model L',mfr:'Lennox',name:'Lennox Model L 13–25 ton (C box)',models:'LGM156–300',
+  curb:'11F58 (8 in), 11F59 (14 in), 11F60 (18 in), 11F61 (24 in) hybrid curb',tcL:102,tcW:86.125,base:'102 × 86 1/8 (straight curb)',
+  retO:'see drawing',supO:'see drawing',duct:'Curb inside 98 1/2 × 82 5/8, 1 3/4 in rails. Check the openings on the Lennox drawing before you build.',src:'Lennox LGM C box product specs, bulletin 210937 (Nov 2024) p. 22 and 45'},
+ {id:'york-zf-036072',grp:'York',mfr:'York',name:'York ZF 3–6 ton (036–072)',models:'ZF036–072',
+  curb:'York roof curb (14 in)',tcL:73,tcW:37.25,base:'73 × 37 1/4 (straight curb)',
+  retO:'19 1/4 × 19 1/4',supO:'19 1/4 × 19 1/4',duct:'2 in rails. Bottom duct openings as drawn by York; check them on site.',src:'Johnson Controls 5188244-YIM-B-1016 fig. 10'}
 ];
 const PROFILE={sk:2.0625,ld:1.625,st:1.75,nk:2.5,fl:1.375,lp:0.75,wbf:1,wtf:1.5};
 const FIELDS=['uLen','uWid','curbL','curbW','clr','H','pL','pW','pGap','pIn','fLen'];
@@ -1372,7 +1391,7 @@ function loadUnit(id){
   if(!u){$('unitNote').textContent='Type the dims below. Save as unit to keep them.';return}
   if(u.tcL){
     const t=TOPF();$('uLen').value=fr(u.tcL-2*t);$('uWid').value=fr(u.tcW-2*t);$('orient').value='0';
-    $('unitNote').innerHTML=`<b>Models:</b> ${esc(u.models)}<br><b>Trane curb:</b> ${esc(u.curb)}, top ${fr(u.tcL)} × ${fr(u.tcW)}, base ${esc(u.base)}<br><b>Return:</b> ${esc(u.retO)} · <b>Supply:</b> ${esc(u.supO)}<br>${esc(u.duct)}<br>Flange outside is set to the Trane curb top. Source: ${esc(u.src)}.`;
+    $('unitNote').innerHTML=`<b>Models:</b> ${esc(u.models)}<br><b>${esc(u.mfr||'Trane')} curb:</b> ${esc(u.curb)}, top ${fr(u.tcL)} × ${fr(u.tcW)}, base ${esc(u.base)}<br><b>Return:</b> ${esc(u.retO)} · <b>Supply:</b> ${esc(u.supO)}<br>${esc(u.duct)}<br>Flange outside is set to the ${esc(u.mfr||'Trane')} curb top. Source: ${esc(u.src)}.`;
     return;
   }
   $('unitNote').textContent=u.note||'';
